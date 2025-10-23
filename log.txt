@@ -1,0 +1,30 @@
+Datos recibidos: Array
+(
+    [doctor_id] => 7
+    [paciente_id] => 12
+    [contenido] => Hola Baruc
+)
+Datos recibidos: Array
+(
+    [doctor_id] => 7
+    [paciente_id] => 12
+    [contenido] => hee
+)
+Datos recibidos: Array
+(
+    [doctor_id] => 12
+    [paciente_id] => 28
+    [contenido] => Hola
+)
+Datos recibidos: Array
+(
+    [doctor_id] => 12
+    [paciente_id] => 28
+    [contenido] => Hola
+)
+Datos recibidos: Array
+(
+    [doctor_id] => 12
+    [paciente_id] => 28
+    [contenido] => buen diseño
+)
